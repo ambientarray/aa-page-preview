@@ -1,0 +1,46 @@
+[
+  {
+    "date": "2026-07-01",
+    "personas": {
+      "tupll/marcus": 0.0,
+      "tupll/dale": 0.0,
+      "jlytics/clara": 0.0,
+      "jlytics/vera": 0.0,
+      "occlusionos/lena": 0.0,
+      "occlusionos/grant": 0.0
+    }
+  },
+  {
+    "date": "2026-07-10",
+    "personas": {
+      "tupll/marcus": 0.0,
+      "tupll/dale": 0.0,
+      "jlytics/clara": 0.0,
+      "jlytics/vera": 0.0,
+      "occlusionos/lena": 0.0,
+      "occlusionos/grant": 0.0
+    }
+  },
+  {
+    "date": "2026-07-16",
+    "personas": {
+      "tupll/marcus": 0.0,
+      "tupll/dale": 0.0,
+      "jlytics/clara": 0.0,
+      "jlytics/vera": 0.0,
+      "occlusionos/lena": 0.0,
+      "occlusionos/grant": 0.0
+    }
+  },
+  {
+    "date": "2026-07-17",
+    "personas": {
+      "tupll/marcus": 0.0,
+      "tupll/dale": 0.0,
+      "jlytics/clara": 0.0,
+      "jlytics/vera": 0.0,
+      "occlusionos/lena": 0.0,
+      "occlusionos/grant": 0.0
+    }
+  }
+]

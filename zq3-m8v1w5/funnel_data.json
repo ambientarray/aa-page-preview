@@ -1,0 +1,288 @@
+{
+  "generated_at": "2026-07-17T14:55:01+00:00",
+  "amf_credits_remaining": 390,
+  "gojiberry_last_updated": "2026-07-16",
+  "funnels": {
+    "tupll": {
+      "_li": {
+        "invites": 311,
+        "accept_pct": 20.6,
+        "reply_pct": 7.8
+      },
+      "_gb": {
+        "hot": 328,
+        "positive_pct": 7.8,
+        "unread": 0
+      },
+      "marcus": {
+        "discovered": 0,
+        "approved": 0,
+        "sent": 0,
+        "replied": 0,
+        "meetings": 0,
+        "reply_rate_pct": 0.0,
+        "bounce_rate_pct": 0.0,
+        "unsub_rate_pct": 0.0,
+        "gb": {
+          "invites": 0,
+          "accepts": 0,
+          "replies": 0,
+          "hot": 0,
+          "unread": 0,
+          "positive_pct": 0
+        },
+        "smartlead": {},
+        "spark": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "dale": {
+        "discovered": 0,
+        "approved": 0,
+        "sent": 0,
+        "replied": 0,
+        "meetings": 0,
+        "reply_rate_pct": 0.0,
+        "bounce_rate_pct": 0.0,
+        "unsub_rate_pct": 0.0,
+        "gb": {
+          "invites": 0,
+          "accepts": 0,
+          "replies": 0,
+          "hot": 0,
+          "unread": 0,
+          "positive_pct": 0
+        },
+        "smartlead": {},
+        "spark": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "_spark": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "jlytics": {
+      "_li": {
+        "invites": 0,
+        "accept_pct": 0.0,
+        "reply_pct": 0.0
+      },
+      "_gb": {
+        "hot": 0,
+        "positive_pct": 0.0,
+        "unread": 0
+      },
+      "clara": {
+        "discovered": 150,
+        "approved": 34,
+        "sent": 0,
+        "replied": 0,
+        "meetings": 0,
+        "reply_rate_pct": 0.0,
+        "bounce_rate_pct": 0.0,
+        "unsub_rate_pct": 0.0,
+        "gb": {
+          "invites": 0,
+          "accepts": 0,
+          "replies": 0,
+          "hot": 0,
+          "unread": 0,
+          "positive_pct": 0
+        },
+        "smartlead": {
+          "id": 3378344,
+          "user_id": 495771,
+          "created_at": "2026-05-22T19:30:12.311Z",
+          "status": "DRAFTED",
+          "name": "gpp-medical-tx",
+          "sent_count": "0",
+          "open_count": "0",
+          "click_count": "0",
+          "reply_count": "0",
+          "block_count": "0",
+          "total_count": "69",
+          "sequence_count": "3",
+          "drafted_count": "69",
+          "tags": null,
+          "unique_sent_count": "0",
+          "unique_open_count": "0",
+          "unique_click_count": "0",
+          "client_id": null,
+          "bounce_count": "0",
+          "parent_campaign_id": null,
+          "unsubscribed_count": "0",
+          "campaign_lead_stats": {
+            "total": 23,
+            "paused": 0,
+            "blocked": 0,
+            "revenue": 0,
+            "stopped": 0,
+            "completed": 0,
+            "inprogress": 0,
+            "interested": 0,
+            "notStarted": 23
+          },
+          "team_member_id": null,
+          "send_as_plain_text": false,
+          "client_name": null,
+          "client_email": null,
+          "client_company_name": null
+        },
+        "spark": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "vera": {
+        "discovered": 200,
+        "approved": 31,
+        "sent": 0,
+        "replied": 0,
+        "meetings": 0,
+        "reply_rate_pct": 0.0,
+        "bounce_rate_pct": 0.0,
+        "unsub_rate_pct": 0.0,
+        "gb": {
+          "invites": 0,
+          "accepts": 0,
+          "replies": 0,
+          "hot": 0,
+          "unread": 0,
+          "positive_pct": 0
+        },
+        "smartlead": {
+          "id": 3598674,
+          "user_id": 495771,
+          "created_at": "2026-07-06T18:27:05.645Z",
+          "status": "ACTIVE",
+          "name": "jlytics-legal-vera",
+          "sent_count": "18",
+          "open_count": "12",
+          "click_count": "0",
+          "reply_count": "0",
+          "block_count": "0",
+          "total_count": "27",
+          "sequence_count": "3",
+          "drafted_count": "9",
+          "tags": null,
+          "unique_sent_count": "9",
+          "unique_open_count": "7",
+          "unique_click_count": "0",
+          "client_id": null,
+          "bounce_count": "0",
+          "parent_campaign_id": null,
+          "unsubscribed_count": "0",
+          "campaign_lead_stats": {
+            "total": 9,
+            "paused": 0,
+            "blocked": 0,
+            "revenue": 0,
+            "stopped": 0,
+            "completed": 0,
+            "inprogress": 9,
+            "interested": 0,
+            "notStarted": 0
+          },
+          "team_member_id": null,
+          "send_as_plain_text": false,
+          "client_name": null,
+          "client_email": null,
+          "client_company_name": null
+        },
+        "spark": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "_spark": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "occlusionos": {
+      "_li": {
+        "invites": 0,
+        "accept_pct": 0.0,
+        "reply_pct": 0.0
+      },
+      "_gb": {
+        "hot": 0,
+        "positive_pct": 0.0,
+        "unread": 0
+      },
+      "lena": {
+        "discovered": 0,
+        "approved": 0,
+        "sent": 0,
+        "replied": 0,
+        "meetings": 0,
+        "reply_rate_pct": 0.0,
+        "bounce_rate_pct": 0.0,
+        "unsub_rate_pct": 0.0,
+        "gb": {
+          "invites": 0,
+          "accepts": 0,
+          "replies": 0,
+          "hot": 0,
+          "unread": 0,
+          "positive_pct": 0
+        },
+        "smartlead": {},
+        "spark": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "grant": {
+        "discovered": 0,
+        "approved": 0,
+        "sent": 0,
+        "replied": 0,
+        "meetings": 0,
+        "reply_rate_pct": 0.0,
+        "bounce_rate_pct": 0.0,
+        "unsub_rate_pct": 0.0,
+        "gb": {
+          "invites": 0,
+          "accepts": 0,
+          "replies": 0,
+          "hot": 0,
+          "unread": 0,
+          "positive_pct": 0
+        },
+        "smartlead": {},
+        "spark": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "_spark": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "source": "Supabase + Smartlead (live) merged with manual_inputs.json (meetings, Gojiberry, AMF balance)"
+}
